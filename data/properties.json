@@ -11,10 +11,18 @@
     "beds": 1,
     "baths": 1,
     "mls_number": "26044711",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0001/28e8d34329c486b028d04fe4f6f43a7b83add630.jpg",
     "description": "Discover this beautiful, recently painted, and generously sized apartment offering approximately 1,000 sq. ft. of comfortable living space! 1 Enormous Bedroom 1 Full Bathroom Approximately 1,000 Sq. Ft. of Living Space Freshly Painted Throughout Spacious and Comfortable Layout Convenient Hackensack Location Enjoy the perfect combination of space, comfort, and convenience in a desirable Hackensack location. A wonderful place to call home!",
     "state": "NJ",
-    "agent_id": "A0011"
+    "agent_id": "A0011",
+    "photo_urls": [
+      "images/excel-properties/P0001/28e8d34329c486b028d04fe4f6f43a7b83add630.jpg",
+      "images/excel-properties/P0001/44f9b455a600ae7cf485203cd1980eae06a71833.jpg",
+      "images/excel-properties/P0001/65bbe1685c7ed0989ec4f3a756751565ea5f2de5.jpg",
+      "images/excel-properties/P0001/a5ec289e3c8570d3e5079d8239d227edfce22dc1.jpg",
+      "images/excel-properties/P0001/ba1a336b485d57b3977a5706d182cf5662efbfba.jpg",
+      "images/excel-properties/P0001/2d804ec1349529b74a6f90d48882fc87e53fb291.jpg"
+    ]
   },
   {
     "property_id": "P0002",
@@ -28,10 +36,26 @@
     "beds": 2,
     "baths": 2,
     "mls_number": "26043960",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0002/3eeed029a8de24f4be9e0f19196c21c3615f3cb6.jpg",
     "description": "Great opportunity to rent a well maintained and beautiful TWO BEDROOM/TWO BATH unit. Steps away to NYC bus transportation and close to absolutely everything, this spacious 1100 square foot unit includes washer/dryer and a large balcony. Plenty of closet space. The rental comes with one garage parking space, a storage space and guest parking outside. Elevator in complex. Utilities not included. Pets not permitted. Make an appointment today!",
     "state": "NJ",
-    "agent_id": "A0009"
+    "agent_id": "A0009",
+    "photo_urls": [
+      "images/excel-properties/P0002/3eeed029a8de24f4be9e0f19196c21c3615f3cb6.jpg",
+      "images/excel-properties/P0002/873ee6f20fb1e48ec9e8f3e292ab45b2139b69a3.jpg",
+      "images/excel-properties/P0002/ad6bf8c8760334c579d4226367e24b3e2afef2ef.jpg",
+      "images/excel-properties/P0002/21e754ca6b07f6564b2edc72528fb6e1752b7546.jpg",
+      "images/excel-properties/P0002/6348dcca74208044bc6ece6d0457cb9ac0dbeb3b.jpg",
+      "images/excel-properties/P0002/b7d2f8f1b9a64ac907bef37337a0f4bf4cb44f45.jpg",
+      "images/excel-properties/P0002/bafddec55396ded8522ce5f6a0353bfeed5487e2.jpg",
+      "images/excel-properties/P0002/1dafa14f30770bbcbb0afa15fe83f4dea057f684.jpg",
+      "images/excel-properties/P0002/8e46a0a0e088e3e9f649b2cad45faea426479489.jpg",
+      "images/excel-properties/P0002/8c09d8e4da128ddf71e7f71c265ad6c2eb07f9d1.jpg",
+      "images/excel-properties/P0002/f2b2a59cab10ae92716d9858dc1450c30568434a.jpg",
+      "images/excel-properties/P0002/5ab89944923e01b55284747a1ab620d51b0b06d2.jpg",
+      "images/excel-properties/P0002/f42efc3d4f3e2a4ecf80c1b02f8c96711d12f166.jpg",
+      "images/excel-properties/P0002/454057d36cd3b7a637255eff0dfa47b73f5bae30.jpg"
+    ]
   },
   {
     "property_id": "P0003",
@@ -45,10 +69,23 @@
     "beds": 3,
     "baths": 1,
     "mls_number": "26043049",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0003/cd24bbff57da1e4fe21a9ed838d570aae4faf734.jpg",
     "description": "WELCOME TO THIS BEAUTIFUL RENOVATED APARTMENT IN THE HEART OF LITTLE FERRY. THIS CHARMING APARTMENT FEAUTURES 3 BEDROOMS, LARGE LIVING ROOM, AMPLE EAT-IN-KITCHEN , AND UPDATED BATHROOM. POTENTIAL TENANTS HAVE ACCESS TO A WASHER & DRYER ROOM IN BASEMENT. USE OF BACKYARD. DRIVEWAY FOR 2 VEHICLES. SITUATED NEAR PUBLIC TRANSPORTATION, SCHOOLS AND LOCAL RESTAURANTS. DON'T MISS THIS OPPORTUNITY!!!! EASY TO SHOW",
     "state": "NJ",
-    "agent_id": "A0010"
+    "agent_id": "A0010",
+    "photo_urls": [
+      "images/excel-properties/P0003/cd24bbff57da1e4fe21a9ed838d570aae4faf734.jpg",
+      "images/excel-properties/P0003/320e0f0132cc630a991eafe71ae50dd797154e60.jpg",
+      "images/excel-properties/P0003/4224eea17577b8d9a8114ed593c1f75f1ec4c7f2.jpg",
+      "images/excel-properties/P0003/24eddcc33f9083367b380b54d5a0ffa50a1292f9.jpg",
+      "images/excel-properties/P0003/11c0336ec30969fb52949e3aa7a3a223e7503f27.jpg",
+      "images/excel-properties/P0003/f71c466dbf75c573d2becbdc1c1125e10c4b2cd8.jpg",
+      "images/excel-properties/P0003/46705ddc5041acb4f8452546ca42f0c7e4f9c38e.jpg",
+      "images/excel-properties/P0003/338eaed7040c95304eb29a400bd1333133df2745.jpg",
+      "images/excel-properties/P0003/418dd24ed3d342861788242d6d2f48a2a619b205.jpg",
+      "images/excel-properties/P0003/a8a5c6bc6bd626897761758b3718ed1a0f4eb008.jpg",
+      "images/excel-properties/P0003/5664b452153665026de16106003562885ef07890.jpg"
+    ]
   },
   {
     "property_id": "P0004",
@@ -62,10 +99,13 @@
     "beds": 3,
     "baths": 1,
     "mls_number": "26042633",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0004/ecdfc9af475213ce7a017202f9b4e5d2c57727fe.jpg",
     "description": "WITH SOME TLC YOU CAN MAKE THIS 3 BEDROOM,1 AND A HALF BATH HOME INTO WHAT YOU WANT IN A HOME. THE 1ST FLOOR FEATURES A NICE SIZE ENTRANCE FOYER AND CLOSET, A VERY SPACIOUS LIVING ROOM, EAT IN KITCHEN, BEDROOM AND A FULL BATH. THE 2ND FLOOR FEATURES 2 BEDROOMS AND STORAGE AREA. THE BASEMENT IS UNFINISHED AND HAS A UTILITY ROOM, LAUNDRY AREA, STORAGE AREA AND A ROOM YOU CAN MAKE INTO A PLAYROOM OR WHATEVER YOUR NEEDS ARE. THERE'S ALSO A 1 CAR GARAGE AND PARKING FOR 3 OR 4 CARS. THE HOME IS BEING SOLD AS-IS. THE ROOF IS 12 YEARS OLD.",
     "state": "NJ",
-    "agent_id": "A0007"
+    "agent_id": "A0007",
+    "photo_urls": [
+      "images/excel-properties/P0004/ecdfc9af475213ce7a017202f9b4e5d2c57727fe.jpg"
+    ]
   },
   {
     "property_id": "P0005",
@@ -79,10 +119,20 @@
     "beds": 3,
     "baths": 1,
     "mls_number": "26041578",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0005/76d38dd3ff0d77fe4dd3fb385bd14b1ec9c06bd0.jpg",
     "description": "WELCOME TO YOUR NEXT CHAPTER IN SADDLE BROOK. THIS RENOVATED, CHARMING RANCH-STYLE HOME PERFECTLY BLENDS CHARM AND COMFORT. THIS INVITES YOU INTO A NICE-SIZE LIVING ROOM, MODERN EAT-IN KITCHEN, DINING AREA, 3 BEDROOMS, CENTRAL AIR, 2 FULL BATHS, AND A FINISHED BASEMENT. THE BACKYARD PROVIDES AN OUTDOOR AREA IDEAL FOR RELAXING AND ENTERTAINING. QUICK ACCESS TO TRANSPORTATION, EASY COMMUTE TO NYC, SHOPPING AND SCHOOLS- EASY TO SHOW!!!!",
     "state": "NJ",
-    "agent_id": "A0010"
+    "agent_id": "A0010",
+    "photo_urls": [
+      "images/excel-properties/P0005/76d38dd3ff0d77fe4dd3fb385bd14b1ec9c06bd0.jpg",
+      "images/excel-properties/P0005/b4fb1307295ed255bce3906c0840a34d9e460f38.jpg",
+      "images/excel-properties/P0005/d9253b66167c961aa8c70acee6d079040c7cf480.jpg",
+      "images/excel-properties/P0005/42525c645b731af0cd89db3e58d5e6fba77325cc.jpg",
+      "images/excel-properties/P0005/c935691feaf37979607c6f17598c4ddfdd9b66ef.jpg",
+      "images/excel-properties/P0005/3d867e6b7090288ea500c4d8a2ca381231d66166.jpg",
+      "images/excel-properties/P0005/7dad9a22fcda8006f401deb0a8a9b531648e6257.jpg",
+      "images/excel-properties/P0005/5730f45e27458ee513d281eb00a8b12a84be0a44.jpg"
+    ]
   },
   {
     "property_id": "P0006",
@@ -96,10 +146,19 @@
     "beds": 1,
     "baths": 1,
     "mls_number": "26034880",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0006/8da44c12bda717bdb7e6d7321f26a87d76b02d92.jpg",
     "description": "Spacious 2st FL apartment. Has front and rear entrance. 1 parking spot in rear. Use of backyard. No pets",
     "state": "NJ",
-    "agent_id": "A0010"
+    "agent_id": "A0010",
+    "photo_urls": [
+      "images/excel-properties/P0006/8da44c12bda717bdb7e6d7321f26a87d76b02d92.jpg",
+      "images/excel-properties/P0006/e83946750cde7c5b36eb5f267bd8e9bbb9fe6246.jpg",
+      "images/excel-properties/P0006/41206d2f4f47dba6e4fc08ca864a5fda13bdc482.jpg",
+      "images/excel-properties/P0006/945a662edc6010d56413db49c50dcead10315697.jpg",
+      "images/excel-properties/P0006/d2d7d674054486b4c35deb1fdfd71746dc390a28.jpg",
+      "images/excel-properties/P0006/5e122e6c446c0cd679728c8325332889d96ba3c7.jpg",
+      "images/excel-properties/P0006/7cd98d4a9248d005de23b255f3e551e72ff375c6.jpg"
+    ]
   },
   {
     "property_id": "P0007",
@@ -113,10 +172,21 @@
     "beds": 2,
     "baths": 1,
     "mls_number": "26034736",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0007/0f4c31a2ad87f41def4368b198f62ca179a623e6.jpg",
     "description": "Located close to everything including major highways and NYC bus transportation, this lovely and meticulously clean 2 Bedroom/1 Bath unit located on the second floor of a TWO FAMILY home in desirable South Hackensack is available for rent immediately. Spacious eat-in kitchen and Living room. Beautiful hard wood floors. Backyard use is permitted. Parking available in driveway for two cars. Across the street from a scenic park to enjoy walking or relaxing. Strong credit score and financials required. Applicants must submit to background check and interview. Lease agreement for 1 year with the possibility of renewal. First month's rent and security deposit (1 month) due at signing of lease. No smoking indoors. No pets. Utilities not included.",
     "state": "NJ",
-    "agent_id": "A0009"
+    "agent_id": "A0009",
+    "photo_urls": [
+      "images/excel-properties/P0007/0f4c31a2ad87f41def4368b198f62ca179a623e6.jpg",
+      "images/excel-properties/P0007/93eccac94c3b2b72b9305f0422cfe620556462ab.jpg",
+      "images/excel-properties/P0007/84e510af5e1a84bd073c6e3b50f5ce0e47fec212.jpg",
+      "images/excel-properties/P0007/c6891fb441aa22c0d7b242a55a56d4556ae6d07d.jpg",
+      "images/excel-properties/P0007/e08d5e795f1627794e5cb50d228c8e8542ad9c6d.jpg",
+      "images/excel-properties/P0007/274e0534ddbc1468e753247c0b22882358ca7824.jpg",
+      "images/excel-properties/P0007/47fe9f5242a28e4165a4036f2aaabe2d3251304c.jpg",
+      "images/excel-properties/P0007/26a6cf825a896f27925f1c7182a93f194b4ced00.jpg",
+      "images/excel-properties/P0007/7da25421e33956bc4de7ed9e041232c5538e3f6f.jpg"
+    ]
   },
   {
     "property_id": "P0008",
@@ -130,10 +200,13 @@
     "beds": 5,
     "baths": 2,
     "mls_number": "26032868",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0008/20f7d348fc055c5cfd7be0dc8061c902fffe97b6.jpg",
     "description": "Rare opportunity to own a move-in condition, legal two-family home with single-family versatility on a quiet cul-de-sac. Meticulously maintained by original owners since the 1980s, this unique bi-level sits on an oversized lot. Whether you want rental income or space for extended family, the layout handles both beautifully. The bright upstairs main unit features 3 spacious bedrooms, great closet space, an updated kitchen, and a updated bath with a stand-up shower and separate soaking tub. The ground floor offers a private entrance, second kitchen, small living room, full bath, and 1 or 2 bedrooms- depending on how you wish to configure this area. This lower level maximizes space with a dedicated laundry room that includes 2 new electric hot water heaters and a large multi-purpose room currently used as a pool entertainment room. Outside, your private backyard oasis awaits with a gorgeous swimming pool, covered patio for entertaining, and a long driveway with ample parking. All of this is tucked away in a peaceful neighborhood while remaining close to shopping, dining, schools, and transit. ***Back on the Market Dec 1st: previous sale contract was contingent upon buyer selling property and was unable to complete transaction.",
     "state": "NJ",
-    "agent_id": "A0009"
+    "agent_id": "A0009",
+    "photo_urls": [
+      "images/excel-properties/P0008/20f7d348fc055c5cfd7be0dc8061c902fffe97b6.jpg"
+    ]
   },
   {
     "property_id": "P0009",
@@ -147,10 +220,22 @@
     "beds": 3,
     "baths": 2,
     "mls_number": "26032563",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0009/448311d2ed501b2f391e76796b42ae6337d1dac5.jpg",
     "description": "Well-maintained three Bedrooms, two bathrooms home. The rental includes off-street parking spaces in the driveway. It is also within walking distance of public transportation to NYC and conveniently located near shopping and restaurants. Proof of Income, Credit Check, Rental insurance. Pets are conditionals, depends on the weight and breed, an extra fee will be added.",
     "state": "NJ",
-    "agent_id": "A0011"
+    "agent_id": "A0011",
+    "photo_urls": [
+      "images/excel-properties/P0009/448311d2ed501b2f391e76796b42ae6337d1dac5.jpg",
+      "images/excel-properties/P0009/89104b79d2b01e2bd58c8d880e8d1c1dc410a442.jpg",
+      "images/excel-properties/P0009/38e15fad4bc843217f1c0ab66216076ccbff58df.jpg",
+      "images/excel-properties/P0009/3810e6d3a831dd52dc4ad98368daa05fbceef005.jpg",
+      "images/excel-properties/P0009/ae3fa70cbbe5daa4a7564a88c740b94f1fb31c9c.jpg",
+      "images/excel-properties/P0009/72e020ce7fae2ba157f76a857ff5e824e5d15efb.jpg",
+      "images/excel-properties/P0009/5dc69c9b2075c336e8f5ecffa5fbe3d9f190be7e.jpg",
+      "images/excel-properties/P0009/5f7c4ee9cc0f9288a2eb4dd22baa2587c7eafb7c.jpg",
+      "images/excel-properties/P0009/6aef1a4b10534a7dcbfac6e3f16433c43b22a9a6.jpg",
+      "images/excel-properties/P0009/03e98655ddae2edcbd356b57cfd5384003f2c969.jpg"
+    ]
   },
   {
     "property_id": "P0010",
@@ -164,10 +249,18 @@
     "beds": 1,
     "baths": 1,
     "mls_number": "26029377",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0010/efcd1db675a7d4497a73fc29d5509117b81057ab.jpg",
     "description": "Cozy lower-level 1 Bedroom apartment - Tile floors throughout - Kitchen with granite countertop - Lots of closet space. Washer and dryer hookup - Close to NY transportation. Parking space for 1 car. No pets.",
     "state": "NJ",
-    "agent_id": "A0010"
+    "agent_id": "A0010",
+    "photo_urls": [
+      "images/excel-properties/P0010/efcd1db675a7d4497a73fc29d5509117b81057ab.jpg",
+      "images/excel-properties/P0010/0b267c54d0fb5f1fae7741f4cf392357ca0182ad.jpg",
+      "images/excel-properties/P0010/20079bf97c805aaa1cb4abdbafada66a5eb6a6f7.jpg",
+      "images/excel-properties/P0010/384ca84c68c776d71a37afdd3bdebadfafa25f89.jpg",
+      "images/excel-properties/P0010/898f8ff5e82b3078afea72e54aa5735ae8f2ad47.jpg",
+      "images/excel-properties/P0010/302528a9f7d64ad46935852e42e96b4afad8b530.jpg"
+    ]
   },
   {
     "property_id": "P0011",
@@ -181,10 +274,17 @@
     "beds": 3,
     "baths": 1,
     "mls_number": "26029339",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0011/a99c11fc3becf5a97d7db8a826158ecb44231ad4.jpg",
     "description": "Opportunity knocks in one of Little Ferry’s most sought-after neighborhoods. This classic Cape Cod home is ready for your modern design updates and offers a great chance to customize and build instant equity. The first floor features the primary bedroom, a second bedroom, and a full bath. Upstairs, you will find the third bedroom plus an additional bonus room that works perfectly as a home office or playroom. There is plenty of storage between the large basement and the 1-car garage. A major highlight is the huge backyard—perfect for entertaining, gardening, or a future home expansion. The property has been exceptionally clean and well-maintained by long-time owners. Premier location close to local schools, parks, shopping, and easy NYC commuting options. Property sold as-is. Bring your vision and make this home your own",
     "state": "NJ",
-    "agent_id": "A0009"
+    "agent_id": "A0009",
+    "photo_urls": [
+      "images/excel-properties/P0011/a99c11fc3becf5a97d7db8a826158ecb44231ad4.jpg",
+      "images/excel-properties/P0011/ce162e29d9ad995d34f5a6444c8a442792692477.jpg",
+      "images/excel-properties/P0011/ea6936af53dfbbc78e186db1ed63d4df353f1ada.jpg",
+      "images/excel-properties/P0011/74276ee39ace2faf872423b1634fe6c1c198e1c0.jpg",
+      "images/excel-properties/P0011/1ece1a8b1c0b9be2a1c557cb99910ba8fffdbed7.jpg"
+    ]
   },
   {
     "property_id": "P0012",
@@ -198,9 +298,15 @@
     "beds": 4,
     "baths": 2,
     "mls_number": "26027883",
-    "photo_url": "",
+    "photo_url": "images/excel-properties/P0012/99814f57c8c20ff09a72ffecc7b663ba829dd0c7.jpg",
     "description": "Spacious and beautifully updated 2-floor apartment for rent in a prime Guttenberg location. This well-maintained unit offers 4 bedrooms and 2 full bathrooms, perfect for comfortable living. Features include a modern updated kitchen with newer appliances, stylish finishes, and generous living space throughout. The unit spans two levels, providing privacy and flexibility for families or shared living arrangements. Available furnished or unfurnished (negotiable) to suit tenant needs. Conveniently located just steps from Bergenline Avenue, offering easy access to shopping, dining, and everyday essentials. Commuters will love the proximity to NYC transportation, including buses and nearby rail options. Warm, inviting, and move-in ready this apartment is ideal for those seeking space, comfort, and convenience in a vibrant neighborhood.",
     "state": "NJ",
-    "agent_id": "A0002"
+    "agent_id": "A0002",
+    "photo_urls": [
+      "images/excel-properties/P0012/99814f57c8c20ff09a72ffecc7b663ba829dd0c7.jpg",
+      "images/excel-properties/P0012/102f032b71bc93686a62533bde73d7b969066689.jpg",
+      "images/excel-properties/P0012/eb25acda4697ec4e4cf3cbb08b2e3f841715213b.jpg",
+      "images/excel-properties/P0012/919df5f62d5167e55c3beccbed22076429a37758.jpg"
+    ]
   }
 ]
