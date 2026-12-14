@@ -389,58 +389,318 @@
     <br>
     (201) 641-1333
   </footer>
-
   <script>
-    let currentStatus = "all";
 
-    const buttons = document.querySelectorAll(
-      ".filters button"
-    );
+  let currentStatus = "all";
 
-    const typeSelect = document.getElementById(
-      "propertyType"
-    );
+  let properties = [];
 
-    const cards = document.querySelectorAll(
-      ".property-card"
-    );
+  const grid = document.querySelector(".property-grid");
 
-    function updateProperties() {
-      const currentType = typeSelect.value;
+  const buttons = document.querySelectorAll(".filters button");
 
-      cards.forEach(function(card) {
-        const statusMatches =
-          currentStatus === "all" ||
-          card.dataset.status === currentStatus;
+  const typeSelect = document.getElementById("propertyType");
 
-        const typeMatches =
-          currentType === "all" ||
-          card.dataset.type === currentType;
+  const notice = document.querySelector(".notice");
 
-        card.style.display =
-          statusMatches && typeMatches ? "" : "none";
-      });
-    }
+  grid.innerHTML = "";
 
-    buttons.forEach(function(button) {
-      button.addEventListener("click", function() {
-        currentStatus = button.dataset.filter;
+  notice.textContent = "Loading properties...";
 
-        buttons.forEach(function(item) {
-          item.classList.remove("active");
-        });
+  function escapeHTML(value) {
 
-        button.classList.add("active");
+    return String(value ?? "").replace(/[&<>"']/g, c => ({
 
-        updateProperties();
-      });
+      "&": "&amp;",
+
+      "<": "&lt;",
+
+      ">": "&gt;",
+
+      '"': "&quot;",
+
+      "'": "&#39;"
+
+    }[c]));
+
+  }
+
+  function formatPrice(value) {
+
+    if (value == null || value === "") return "Contact us";
+
+    const price = Number(value);
+
+    if (!Number.isFinite(price)) return "Contact us";
+
+    return new Intl.NumberFormat("en-US", {
+
+      style: "currency",
+
+      currency: "USD",
+
+      maximumFractionDigits: 0
+
+    }).format(price);
+
+  }
+
+  function safePhoto(value) {
+
+    if (!value) return "";
+
+    try {
+
+      const url = new URL(value, document.baseURI);
+
+      if (["http:", "https:"].includes(url.protocol)) {
+
+        return escapeHTML(url.href);
+
+      }
+
+    } catch (error) {}
+
+    return "";
+
+  }
+
+  function renderProperties() {
+
+    const currentType = typeSelect.value;
+
+    const filtered = properties.filter(p => {
+
+      const listing = String(p.listing_type || "").toLowerCase();
+
+      const status = String(p.status || "").trim().toLowerCase();
+
+      const statusMatches =
+
+        currentStatus === "all" ||
+
+        listing === "for " + currentStatus;
+
+      const typeMatches =
+
+        currentType === "all" ||
+
+        p.property_type === currentType;
+
+      return status === "active" &&
+
+        statusMatches && typeMatches;
+
     });
 
-    typeSelect.addEventListener(
-      "change",
-      updateProperties
-    );
-  </script>
+    grid.innerHTML = "";
 
+    filtered.forEach(p => {
+
+      const card = document.createElement("article");
+
+      card.className = "property-card";
+
+      const photo = safePhoto(p.photo_url);
+
+      const image = photo
+
+        ? `<img src="${photo}"
+
+            alt="${escapeHTML(p.street_address)}"
+
+            loading="lazy"
+
+            style="width:100%;height:220px;object-fit:cover;display:block;">`
+
+        : `<div class="property-image">
+
+            ${escapeHTML(p.property_type)}
+
+           </div>`;
+
+      card.innerHTML = `
+
+        ${image}
+
+        <div class="property-info">
+
+          <span class="status">
+
+            ${escapeHTML(p.listing_type)}
+
+          </span>
+
+          <h2 style="color:#aa8e59;font-weight:bold;">
+
+            ${formatPrice(p.price_usd)}
+
+          </h2>
+
+          <h2>${escapeHTML(p.street_address)}</h2>
+
+          <p>
+
+            ${escapeHTML(p.city)},
+
+            ${escapeHTML(p.state || "NJ")}
+
+            ${escapeHTML(p.zip_code)}
+
+          </p>
+
+          <p>
+
+            <strong>${escapeHTML(p.beds)}</strong> Beds |
+
+            <strong>${escapeHTML(p.baths)}</strong> Baths
+
+          </p>
+
+          <p>${escapeHTML(p.property_type)}</p>
+
+          <p>
+
+            MLS #${escapeHTML(p.mls_number)}
+
+          </p>
+
+          <p>${escapeHTML(p.description)}</p>
+
+          <a href="tel:+12016411333"
+
+             class="contact-button">
+
+            Request Information
+
+          </a>
+
+        </div>
+
+      `;
+
+      const img = card.querySelector("img");
+
+      if (img) {
+
+        img.addEventListener("error", () => {
+
+          const placeholder = document.createElement("div");
+
+          placeholder.className = "property-image";
+
+          placeholder.textContent = p.property_type || "Property";
+
+          img.replaceWith(placeholder);
+
+        });
+
+      }
+
+      grid.appendChild(card);
+
+    });
+
+    notice.textContent = filtered.length
+
+      ? filtered.length + " properties available. Information subject to change."
+
+      : "No properties match your selection.";
+
+  }
+
+  async function loadProperties() {
+
+    try {
+
+      const response = await fetch(
+
+        "data/properties.json",
+
+        { cache: "no-store" }
+
+      );
+
+      if (!response.ok) {
+
+        throw new Error("HTTP " + response.status);
+
+      }
+
+      properties = await response.json();
+
+      if (!Array.isArray(properties)) {
+
+        throw new Error("Invalid property data");
+
+      }
+
+      const types = [...new Set(
+
+        properties
+
+          .filter(p => String(p.status || "").trim().toLowerCase() === "active")
+
+          .map(p => p.property_type)
+
+          .filter(Boolean)
+
+      )].sort();
+
+      typeSelect.innerHTML = "";
+
+      typeSelect.add(
+
+        new Option("All Property Types", "all")
+
+      );
+
+      types.forEach(type => {
+
+        typeSelect.add(new Option(type, type));
+
+      });
+
+      renderProperties();
+
+    } catch (error) {
+
+      console.error(error);
+
+      notice.textContent =
+
+        "Unable to load properties. Please try again later.";
+
+    }
+
+  }
+
+  buttons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      currentStatus = button.dataset.filter;
+
+      buttons.forEach(item => {
+
+        item.classList.remove("active");
+
+      });
+
+      button.classList.add("active");
+
+      renderProperties();
+
+    });
+
+  });
+
+  typeSelect.addEventListener("change", renderProperties);
+
+  loadProperties();
+
+</script>
+
+  
 </body>
 </html>
