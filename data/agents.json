@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "agent_id": "A0001",
+    "display_name": "Ana Grajales",
+    "work_phone": "201-523-0080",
+    "work_email": "Anagdreamhome@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0002",
+    "display_name": "Cynthia K Barzola",
+    "work_phone": "201-681-4249",
+    "work_email": "cynthiab54@yahoo.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0003",
+    "display_name": "Erilsy Martinez",
+    "work_phone": "973-573-3337",
+    "work_email": "erilsymartinez@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0004",
+    "display_name": "Joyce Molinari",
+    "work_phone": "201-394-6971",
+    "work_email": "joycemolinari@aol.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0005",
+    "display_name": "Juan Moran",
+    "work_phone": "201-218-9197",
+    "work_email": "c21juanm@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0006",
+    "display_name": "Karla Torres",
+    "work_phone": "201-598-6019",
+    "work_email": "ktrealestategr@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0007",
+    "display_name": "Lou Tedeseco",
+    "work_phone": "201-394-4220",
+    "work_email": "loutedesco625@aol.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0008",
+    "display_name": "Mary Giordano",
+    "work_phone": "201-707-7411",
+    "work_email": "giordano11.mg@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0009",
+    "display_name": "Mauro Raguseo",
+    "work_phone": "201-755-6407",
+    "work_email": "realestatevmr@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0010",
+    "display_name": "Monse Moran",
+    "work_phone": "201-220-7067",
+    "work_email": "monsiem@yahoo.com",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0011",
+    "display_name": "Ninive Roth",
+    "work_phone": "609-321-5780",
+    "work_email": "roth@ngrreal.estate",
+    "photo_url": "",
+    "bio": ""
+  },
+  {
+    "agent_id": "A0012",
+    "display_name": "Yanina Montero",
+    "work_phone": "973-861-5484",
+    "work_email": "yanina9193@gmail.com",
+    "photo_url": "",
+    "bio": ""
+  }
+]
