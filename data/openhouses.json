@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "open_house_id": "OH0002",
+    "property_id": "P0005",
+    "date": "2026-12-19",
+    "start_time": "13:00",
+    "end_time": "15:00",
+    "time_zone": "America/New_York",
+    "host_agent_id": "A0010"
+  },
+  {
+    "open_house_id": "OH0003",
+    "property_id": "P0005",
+    "date": "2026-12-20",
+    "start_time": "13:00",
+    "end_time": "15:00",
+    "time_zone": "America/New_York",
+    "host_agent_id": "A0010"
+  }
+]
