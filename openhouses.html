@@ -498,8 +498,10 @@ function zonedParts(date) {
     .formatToParts(date)
     .filter(p => p.type !== "literal")
     .map(p => [p.type, p.value])
-  );
-function eventInstant(date, time) {
+  ); 
+   
+}
+  function eventInstant(date, time) {
 
   const target = Date.parse(
     date + "T" + time + ":00Z"
