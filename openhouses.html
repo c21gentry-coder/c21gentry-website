@@ -13,7 +13,6 @@
   --gold: #ad8d50;
   --dark: #242424;
   --cream: #f8f6f2;
-  --white: #ffffff;
   --gray: #666666;
   --border: #e8e3da;
 }
@@ -26,7 +25,7 @@ body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   color: var(--dark);
-  background: var(--white);
+  background: white;
 }
 
 header {
@@ -48,7 +47,8 @@ header {
   line-height: 1.1;
 }
 
-.logo span {
+.logo span,
+.eyebrow {
   color: var(--gold);
 }
 
@@ -94,7 +94,6 @@ nav a.active {
 }
 
 .eyebrow {
-  color: var(--gold);
   text-transform: uppercase;
   letter-spacing: 3px;
   font-size: 12px;
@@ -120,9 +119,9 @@ h1 {
 }
 
 .open-house-section {
-  padding: 80px 6%;
-  max-width: 1400px;
+  max-width: 1300px;
   margin: auto;
+  padding: 75px 5% 100px;
 }
 
 .section-heading {
@@ -137,7 +136,10 @@ h1 {
 
 .house-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 600px));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 400px), 760px)
+  );
   justify-content: center;
   gap: 35px;
 }
@@ -145,68 +147,59 @@ h1 {
 .house-card {
   background: white;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 4px;
   overflow: hidden;
-  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
-  transition: transform .25s, box-shadow .25s;
-}
-
-.house-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 45px rgba(0,0,0,0.12);
+  box-shadow: 0 14px 45px rgba(0,0,0,0.08);
 }
 
 .house-image {
   width: 100%;
-  height: 340px;
-  object-fit: cover;
+  height: auto;
+  max-height: 490px;
+  object-fit: contain;
   display: block;
-  background: #eeeae2;
+  background: var(--cream);
 }
 
 .house-details {
-  padding: 32px;
+  padding: 42px 48px;
 }
 
 .house-badge {
-  display: inline-block;
-  background: var(--gold);
-  color: white;
-  padding: 9px 15px;
+  color: var(--gold);
   font-size: 11px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  border-radius: 3px;
+  font-weight: bold;
+  letter-spacing: 2.5px;
 }
 
 .house-details h3 {
-  font-size: 32px;
-  margin: 20px 0 8px;
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 17px 0 9px;
 }
 
 .house-location {
-  color: var(--gray);
   font-size: 15px;
-  margin: 0;
+  color: var(--gray);
 }
 
 .house-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 26px 0;
+  margin: 30px 0;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  margin: 25px 0;
-  padding: 20px 0;
-  line-height: 2;
-  font-size: 14px;
+  line-height: 1.7;
 }
 
 .house-info strong {
-  color: var(--dark);
-}
-
-.house-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  display: block;
+  color: #80652e;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 5px;
 }
 
 .button {
@@ -216,59 +209,76 @@ h1 {
   color: white;
   text-decoration: none;
   text-align: center;
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  font-weight: bold;
-  text-transform: uppercase;
+  font: bold 12px Arial;
   letter-spacing: 1px;
+  text-transform: uppercase;
   border: 1px solid var(--gold);
-  border-radius: 4px;
+  border-radius: 3px;
   cursor: pointer;
-  transition: background .2s;
 }
 
 .button:hover {
   background: var(--dark);
   border-color: var(--dark);
-}
-
-.calendar-button {
-  background: var(--gold);
-  border-color: var(--gold);
-}
-
-.calendar-button:disabled {
-  opacity: .5;
-  cursor: not-allowed;
+  color: white;
 }
 
 .directions-button {
-  background: transparent;
+  background: white;
   color: var(--dark);
-  border-color: var(--gold);
 }
 
-.directions-button:hover {
-  background: var(--gold);
-  color: white;
-  border-color: var(--gold);
+.house-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
 }
 
 .calendar-options {
-  margin-top: 14px;
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
+  padding: 12px 0;
 }
 
 .calendar-options[hidden] {
   display: none;
 }
 
-.calendar-options a {
+.calendar-options a,
+.host a {
   color: #80652e;
   font-size: 13px;
-  text-decoration: underline;
+}
+
+.event {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.event p {
+  margin: 6px 0 12px;
+  color: var(--gray);
+}
+
+.host {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.host img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.host small {
+  display: block;
+  color: var(--gray);
+  margin-bottom: 4px;
 }
 
 .contact-section {
@@ -295,14 +305,17 @@ footer {
   line-height: 1.8;
 }
 
+.message {
+  text-align: center;
+  padding: 40px;
+  background: var(--cream);
+  color: var(--gray);
+}
+
 @media (max-width: 950px) {
-  header {
+  header, nav {
     justify-content: center;
     text-align: center;
-  }
-
-  nav {
-    justify-content: center;
   }
 }
 
@@ -316,7 +329,7 @@ footer {
   }
 
   .open-house-section {
-    padding: 60px 5%;
+    padding: 55px 5%;
   }
 
   .section-heading h2 {
@@ -328,176 +341,11 @@ footer {
   }
 
   .house-image {
-    height: 240px;
-  }
-
-  .house-details {
-    padding: 24px;
-  }
-
-  .house-details h3 {
-    font-size: 28px;
-  }
-
-  .house-actions {
-    grid-template-columns: 1fr;
-  }
-}
-/* PREMIUM OPEN HOUSE DESIGN */
-
-.open-house-section {
-  max-width: 1300px;
-  padding: 75px 5% 100px;
-}
-
-.house-grid {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(min(100%, 400px), 760px)
-  );
-  justify-content: center;
-  gap: 35px;
-}
-
-.house-card {
-  background: #ffffff;
-  border: 1px solid #e8e3da;
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: 0 14px 45px rgba(0,0,0,0.08);
-}
-
-.house-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 20px 55px rgba(0,0,0,0.12);
-}
-
-.house-image {
-  width: 100%;
-  height: auto;
-  max-height: 490px;
-  object-fit: contain;
-  display: block;
-  background: #f8f6f2;
-}
-
-.house-details {
-  padding: 42px 48px;
-  text-align: left;
-}
-
-.house-badge {
-  display: inline-block;
-  background: transparent;
-  color: #ad8d50;
-  padding: 0;
-  border-radius: 0;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 2.5px;
-}
-
-.house-details h3 {
-  font-family: Georgia, serif;
-  font-size: clamp(30px, 4vw, 42px);
-  margin: 17px 0 9px;
-}
-
-.house-location {
-  font-size: 15px;
-  color: #777777;
-}
-
-.house-info {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  padding: 26px 0;
-  margin: 30px 0;
-  border-top: 1px solid #e8e3da;
-  border-bottom: 1px solid #e8e3da;
-  line-height: 1.7;
-}
-
-.house-info div {
-  min-width: 0;
-  margin: 0;
-}
-
-.house-info strong {
-  display: block;
-  color: #ad8d50;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  margin-bottom: 5px;
-}
-
-.house-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-.house-actions .button {
-  width: 100%;
-  min-width: 0;
-  padding: 18px 12px;
-  font-size: 11px;
-  letter-spacing: 1px;
-  border-radius: 3px;
-}
-
-.calendar-button {
-  background: #ad8d50;
-  color: white;
-  border-color: #ad8d50;
-}
-
-.calendar-button:hover {
-  background: #242424;
-  border-color: #242424;
-}
-
-.directions-button {
-  background: white;
-  color: #242424;
-  border: 1px solid #ad8d50;
-}
-
-.directions-button:hover {
-  background: #ad8d50;
-  color: white;
-}
-
-.calendar-options {
-  padding-top: 15px;
-  gap: 20px;
-}
-
-@media (max-width: 600px) {
-  .open-house-section {
-    padding: 55px 5%;
-  }
-
-  .house-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .house-image {
-    width: 100%;
-    height: auto;
     max-height: none;
   }
 
   .house-details {
     padding: 28px 24px;
-  }
-
-  .house-info {
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
   }
 
   .house-actions {
@@ -510,6 +358,7 @@ footer {
 <body>
 
 <header>
+
   <a class="logo" href="index.html">
     CENTURY <span>21</span>
     <small>GENTRY REALTORS</small>
@@ -520,7 +369,7 @@ footer {
     <a href="properties.html">Buy</a>
     <a href="properties.html">Rent</a>
     <a href="properties.html">Sell</a>
-    <a href="openhouses.html" class="active">Open Houses</a>
+    <a href="openhouses.html" class="active" aria-current="page">Open Houses</a>
     <a href="team.html">Our Team</a>
     <a href="index.html#about">About Us</a>
     <a href="index.html#contact">Contact</a>
@@ -529,16 +378,18 @@ footer {
   <a class="phone-button" href="tel:+12016411333">
     (201) 641-1333
   </a>
+
 </header>
 
 <main>
 
 <section class="page-hero">
+
   <div class="eyebrow">Discover Your Next Home</div>
 
   <h1>
     Upcoming
-    <span style="color:#ad8d50;">Open Houses</span>
+    <span style="color:#ad8d50">Open Houses</span>
   </h1>
 
   <p>
@@ -546,6 +397,7 @@ footer {
     throughout New Jersey. Join us at our upcoming
     open houses and find a place to call home.
   </p>
+
 </section>
 
 <section class="open-house-section">
@@ -555,97 +407,8 @@ footer {
     <h2>Explore Our Open Houses</h2>
   </div>
 
-  <div class="house-grid">
-
-    <!-- OPEN HOUSE CARD 1 -->
-
-    <article class="house-card">
-
-      <img
-       src="openhouses/64-Eckel.jpg"
-        alt="64 Eckel Road, Little Ferry, NJ "
-        class="house-image"
-      >
-
-      <div class="house-details">
-
-        <span class="house-badge">
-          YOU'RE INVITED
-        </span>
-
-        <h3 id="event-address">
-          147 7th Street
-        </h3>
-
-        <p class="house-location" id="event-city">
-          Saddle Brook, New Jersey 07663
-        </p>
-
-        <div class="house-info">
-
-          <div>
-            <strong>Date:</strong>
-            <span id="event-date">To Be Announced</span>
-          </div>
-
-          <div>
-            <strong>Time:</strong>
-            <span id="event-time">To Be Announced</span>
-          </div>
-
-          <div>
-            <strong>Price:</strong>
-            <span id="event-price">Contact Us</span>
-          </div>
-
-        </div>
-
-        <div class="house-actions">
-
-          <button
-            type="button"
-            class="button calendar-button"
-            id="calendar-toggle"
-            onclick="toggleCalendar()"
-            aria-expanded="false"
-            aria-controls="calendar-options"
-          >
-            + Add to Calendar
-          </button>
-
-          <a
-            id="directions-link"
-            href="https://www.google.com/maps"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="button directions-button"
-          >
-            Get Directions
-          </a>
-
-        </div>
-
-        <div id="calendar-options"
-             class="calendar-options"
-             hidden>
-
-          <a id="google-calendar"
-             href="#"
-             target="_blank"
-             rel="noopener noreferrer">
-            Google Calendar
-          </a>
-
-          <a id="apple-calendar" href="#">
-            Apple / Outlook Calendar
-          </a>
-
-        </div>
-
-      </div>
-
-    </article>
-
+  <div id="house-grid" class="house-grid" aria-live="polite">
+    <p class="message">Loading upcoming open houses...</p>
   </div>
 
 </section>
@@ -677,204 +440,568 @@ footer {
 
 <script>
 
-/* EDIT OPEN HOUSE INFORMATION HERE */
+"use strict";
 
-const openHouse = {
-  address: "64 Eckel Road",
-  city: "Little Ferry, New Jersey 07643",
-  date: "2026-11-08",
-  startTime: "14:00",
-  endTime: "16:00",
-  price: "Contact Us"
-};
+/* AUTOMATIC OPEN HOUSE SYSTEM */
 
-/*
-Set date to the confirmed future event date.
-Example: date: "2026-11-07"
-Leave blank if no event is scheduled.
-*/
+const grid = document.getElementById("house-grid");
+const zone = "America/New_York";
 
-function formatTime(time) {
-  const [hour, minute] = time.split(":").map(Number);
+/* CREATE HTML ELEMENTS */
 
-  return new Date(2000, 0, 1, hour, minute)
-    .toLocaleTimeString("en-US", {
-      hour: "numeric",
-      minute: "2-digit"
-    });
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+
+  return n;
 }
 
-function toggleCalendar() {
-  const options = document.getElementById("calendar-options");
-  const button = document.getElementById("calendar-toggle");
+function link(text, url, cls) {
+  const a = el("a", cls, text);
+  a.href = url;
+  return a;
+}
 
-  options.hidden = !options.hidden;
+/* PROPERTY AND AGENT PHOTOS */
 
-  button.setAttribute(
-    "aria-expanded",
-    String(!options.hidden)
+function imagePath(value) {
+  if (!value) return null;
+
+  try {
+    const u = new URL(value, document.baseURI);
+
+    return ["https:", "http:"].includes(u.protocol)
+      ? u.href
+      : null;
+
+  } catch {
+    return null;
+  }
+}
+
+/* NEW JERSEY TIME ZONE */
+
+function zonedParts(date) {
+  return Object.fromEntries(
+    new Intl.DateTimeFormat("en-CA", {
+      timeZone: zone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23"
+    })
+    .formatToParts(date)
+    .filter(p => p.type !== "literal")
+    .map(p => [p.type, p.value])
   );
 }
 
-function formatICSDate(date, time) {
-  return date.replace(/-/g, "") + "T" +
-    time.replace(":", "") + "00";
+function eventInstant(date, time) {
+
+  if (
+    !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+    !/^([01]\d|2[0-3]):[0-5]\d$/.test(time)
+  ) {
+    return NaN;
+  }
+
+  const target = Date.parse(
+    date + "T" + time + ":00Z"
+  );
+
+  let t = target;
+
+  for (let i = 0; i < 3; i++) {
+
+    const p = zonedParts(new Date(t));
+
+    t += target - Date.parse(
+      ${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}:${p.second}Z
+    );
+
+  }
+
+  const p = zonedParts(new Date(t));
+
+  return (
+    ${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}
+    === date + "T" + time
+  ) ? t : NaN;
 }
 
-function escapeICS(value) {
-  return String(value)
+const dateLabel = t =>
+  new Intl.DateTimeFormat("en-US", {
+    timeZone: zone,
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric"
+  }).format(t);
+
+const timeLabel = t =>
+  new Intl.DateTimeFormat("en-US", {
+    timeZone: zone,
+    hour: "numeric",
+    minute: "2-digit"
+  }).format(t);
+
+const utc = t =>
+  new Date(t)
+    .toISOString()
+    .replace(/[-:]/g, "")
+    .replace(/\.\d{3}/, "");
+
+const esc = v =>
+  String(v)
     .replace(/\\/g, "\\\\")
-    .replace(/\n/g, "\\n")
+    .replace(/\r?\n/g, "\\n")
     .replace(/,/g, "\\,")
     .replace(/;/g, "\\;");
-}
 
-function downloadCalendar(event) {
-  event.preventDefault();
+/* APPLE AND OUTLOOK CALENDAR */
 
-  const location =
-    openHouse.address + ", " + openHouse.city;
+function downloadICS(e, address) {
 
-  const start =
-    formatICSDate(openHouse.date, openHouse.startTime);
-
-  const end =
-    formatICSDate(openHouse.date, openHouse.endTime);
-
-  const ics = [
+  const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
     "PRODID:-//C21 Gentry Realtors//Open Houses//EN",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
-    "DTSTART;TZID=America/New_York:" + start,
-    "DTEND;TZID=America/New_York:" + end,
-    "SUMMARY:" + escapeICS("Open House - CENTURY 21 Gentry Realtors"),
-    "LOCATION:" + escapeICS(location),
-    "DESCRIPTION:" + escapeICS("Join CENTURY 21 Gentry Realtors for an Open House. Call (201) 641-1333."),
+    "UID:" + esc(e.open_house_id) + "@c21gentry",
+    "DTSTAMP:" + utc(Date.now()),
+    "DTSTART:" + utc(e.start),
+    "DTEND:" + utc(e.end),
+    "SUMMARY:" + esc(
+      "Open House | CENTURY 21 Gentry Realtors"
+    ),
+    "LOCATION:" + esc(address),
+    "DESCRIPTION:" + esc(
+      "Join us for an Open House. Call (201) 641-1333."
+    ),
     "END:VEVENT",
     "END:VCALENDAR"
-  ].join("\r\n");
+  ];
 
-  const blob = new Blob([ics], {
-    type: "text/calendar;charset=utf-8"
-  });
+  const blob = new Blob(
+    [lines.join("\r\n") + "\r\n"],
+    { type: "text/calendar;charset=utf-8" }
+  );
 
   const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
 
-  link.href = url;
-  link.download = "C21-Gentry-Open-House.ics";
+  const a = link("", url);
 
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
+  a.download = "C21-" + e.open_house_id + ".ics";
+
+  document.body.append(a);
+  a.click();
+  a.remove();
 
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function setupOpenHouse() {
-  document.getElementById("event-address").textContent =
-    openHouse.address;
+/* OPEN HOUSE DATES AND HOST AGENTS */
 
-  document.getElementById("event-city").textContent =
-    openHouse.city;
+function eventRow(e, address, agents) {
 
-  document.getElementById("event-price").textContent =
-    openHouse.price;
+  const row = el("div", "event");
 
-  const location =
-    openHouse.address + ", " + openHouse.city;
-
-  document.getElementById("directions-link").href =
-    "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(location);
-
-  const calendarButton =
-    document.getElementById("calendar-toggle");
-
-  if (!openHouse.date) {
-    calendarButton.disabled = true;
-    calendarButton.textContent = "Date Coming Soon";
-    return;
-  }
-
-  const startDate = new Date(
-    openHouse.date + "T" + openHouse.startTime + ":00"
+  row.append(
+    el("strong", "", dateLabel(e.start)),
+    el(
+      "p",
+      "",
+      timeLabel(e.start) +
+      " – " +
+      timeLabel(e.end) +
+      " ET"
+    )
   );
 
-  const endDate = new Date(
-    openHouse.date + "T" + openHouse.endTime + ":00"
-  );
+  const agent = agents.get(e.host_agent_id);
 
-  if (
-    Number.isNaN(startDate.getTime()) ||
-    Number.isNaN(endDate.getTime()) ||
-    endDate <= startDate
-  ) {
-    calendarButton.disabled = true;
-    calendarButton.textContent = "Schedule Unavailable";
-    return;
+  if (agent) {
+
+    const host = el("div", "host");
+
+    const src = imagePath(
+      agent.photo_url ||
+      (
+        agent.agent_id === "A0010"
+        ? "images/monserrat-moran.jpg"
+        : ""
+      )
+    );
+
+    if (src) {
+
+      const img = el("img");
+
+      img.src = src;
+      img.alt = agent.display_name || "Host agent";
+
+      img.onerror = () => img.remove();
+
+      host.append(img);
+    }
+
+    const info = el("div");
+
+    info.append(
+      el("small", "", "Hosted by"),
+      el(
+        "strong",
+        "",
+        agent.display_name ||
+        "CENTURY 21 Gentry Realtors"
+      )
+    );
+
+    if (agent.work_phone) {
+
+      info.append(
+        el("br"),
+        link(
+          agent.work_phone,
+          "tel:" +
+          String(agent.work_phone)
+            .replace(/[^+\d]/g, "")
+        )
+      );
+    }
+
+    host.append(info);
+    row.append(host);
   }
 
-  document.getElementById("event-date").textContent =
-    startDate.toLocaleDateString("en-US", {
-      weekday: "long",
-      month: "long",
-      day: "numeric",
-      year: "numeric"
-    });
+  /* ADD TO CALENDAR BUTTON */
 
-  document.getElementById("event-time").textContent =
-    formatTime(openHouse.startTime) +
-    " - " +
-    formatTime(openHouse.endTime);
+  const button = el(
+    "button",
+    "button",
+    "+ Add to Calendar"
+  );
 
-  const googleStart =
-    formatICSDate(openHouse.date, openHouse.startTime);
+  button.type = "button";
+  button.setAttribute("aria-expanded", "false");
 
-  const googleEnd =
-    formatICSDate(openHouse.date, openHouse.endTime);
+  const opts = el("div", "calendar-options");
+  opts.hidden = true;
 
-  const googleURL = new URL(
+  button.onclick = () => {
+
+    opts.hidden = !opts.hidden;
+
+    button.setAttribute(
+      "aria-expanded",
+      String(!opts.hidden)
+    );
+  };
+
+  /* GOOGLE CALENDAR */
+
+  const url = new URL(
     "https://calendar.google.com/calendar/render"
   );
 
-  googleURL.searchParams.set("action", "TEMPLATE");
+  url.search = new URLSearchParams({
+    action: "TEMPLATE",
+    text: "Open House | CENTURY 21 Gentry Realtors",
+    dates: utc(e.start) + "/" + utc(e.end),
+    ctz: zone,
+    location: address,
+    details:
+      "Join us for an Open House! Contact (201) 641-1333."
+  });
 
-  googleURL.searchParams.set(
-    "text",
-    "Open House | CENTURY 21 Gentry Realtors"
+  const google = link(
+    "Google Calendar",
+    url.href
   );
 
-  googleURL.searchParams.set(
-    "dates",
-    googleStart + "/" + googleEnd
+  google.target = "_blank";
+  google.rel = "noopener noreferrer";
+
+  const apple = link(
+    "Apple / Outlook Calendar",
+    "#"
   );
 
-  googleURL.searchParams.set(
-    "ctz",
-    "America/New_York"
-  );
+  apple.onclick = ev => {
+    ev.preventDefault();
+    downloadICS(e, address);
+  };
 
-  googleURL.searchParams.set("location", location);
+  opts.append(google, apple);
+  row.append(button, opts);
 
-  googleURL.searchParams.set(
-    "details",
-    "Join us for an Open House! Contact (201) 641-1333."
-  );
-
-  document.getElementById("google-calendar").href =
-    googleURL.toString();
-
-  document.getElementById("apple-calendar")
-    .addEventListener("click", downloadCalendar);
+  return row;
 }
 
-document.addEventListener(
-  "DOMContentLoaded",
-  setupOpenHouse
-);
+/* AUTOMATIC PROPERTY CARDS */
+
+function card(p, events, agents) {
+
+  const article = el("article", "house-card");
+
+  const src = imagePath(
+    p.photo_url || p.photo_urls?.[0]
+  );
+
+  if (src) {
+
+    const img = el("img", "house-image");
+
+    img.src = src;
+    img.alt = p.street_address || "Property";
+    img.loading = "lazy";
+    img.onerror = () => img.remove();
+
+    article.append(img);
+  }
+
+  const body = el("div", "house-details");
+
+  const city = [
+    p.city,
+    [p.state, p.zip_code]
+      .filter(Boolean)
+      .join(" ")
+  ]
+  .filter(Boolean)
+  .join(", ");
+
+  const address = [
+    p.street_address,
+    city
+  ]
+  .filter(Boolean)
+  .join(", ");
+
+  body.append(
+    el("span", "house-badge", "YOU'RE INVITED"),
+    el("h3", "", p.street_address),
+    el("p", "house-location", city)
+  );
+
+  const info = el("div", "house-info");
+
+  function field(label, value) {
+
+    if (value == null || value === "") return;
+
+    const d = el("div");
+
+    d.append(
+      el("strong", "", label),
+      el("span", "", value)
+    );
+
+    info.append(d);
+  }
+
+  field(
+    "Price",
+    p.price_usd != null &&
+    p.price_usd !== "" &&
+    Number.isFinite(Number(p.price_usd))
+      ? new Intl.NumberFormat("en-US", {
+          style: "currency",
+          currency: "USD",
+          maximumFractionDigits: 0
+        }).format(Number(p.price_usd))
+      : "Contact Us"
+  );
+
+  field("Bedrooms", p.beds);
+  field("Property Type", p.property_type);
+  field("MLS", p.mls_number);
+
+  body.append(info);
+
+  /* DISPLAY ALL UPCOMING DATES */
+
+  for (const e of events) {
+    body.append(
+      eventRow(e, address, agents)
+    );
+  }
+
+  /* PROPERTY ACTIONS */
+
+  const actions = el("div", "house-actions");
+
+  actions.style.marginTop = "24px";
+
+  const directions = link(
+    "Get Directions",
+    "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(address),
+    "button directions-button"
+  );
+
+  directions.target = "_blank";
+  directions.rel = "noopener noreferrer";
+
+  actions.append(
+    directions,
+    link(
+      "View Properties",
+      "properties.html",
+      "button"
+    )
+  );
+
+  body.append(actions);
+  article.append(body);
+
+  return article;
+}
+
+/* CONNECT TO GITHUB JSON FILES */
+
+async function read(name) {
+
+  const response = await fetch(
+    "data/" + name + ".json",
+    { cache: "no-store" }
+  );
+
+  if (!response.ok) {
+    throw Error(name + ": " + response.status);
+  }
+
+  const data = await response.json();
+
+  if (!Array.isArray(data)) {
+    throw Error(name + ": expected array");
+  }
+
+  return data;
+}
+
+let snapshot;
+
+/* FILTER EXPIRED EVENTS */
+
+function render() {
+
+  if (!snapshot) return;
+
+  const [
+    events,
+    properties,
+    agentList
+  ] = snapshot;
+
+  const props = new Map(
+    properties.map(
+      p => [p.property_id, p]
+    )
+  );
+
+  const agents = new Map(
+    agentList.map(
+      a => [a.agent_id, a]
+    )
+  );
+
+  const groups = new Map();
+
+  const upcoming = events
+    .map(e => ({
+      ...e,
+      start: eventInstant(e.date, e.start_time),
+      end: eventInstant(e.date, e.end_time)
+    }))
+    .filter(e =>
+      e.end > Date.now() &&
+      e.end > e.start &&
+      (!e.time_zone || e.time_zone === zone)
+    )
+    .sort((a, b) => a.start - b.start);
+
+  for (const e of upcoming) {
+
+    const p = props.get(e.property_id);
+
+    if (
+      !p ||
+      String(p.status).toLowerCase() !== "active"
+    ) {
+      continue;
+    }
+
+    if (!groups.has(e.property_id)) {
+      groups.set(e.property_id, []);
+    }
+
+    groups.get(e.property_id).push(e);
+  }
+
+  const cards = [...groups].map(
+    ([id, events]) =>
+      card(props.get(id), events, agents)
+  );
+
+  grid.replaceChildren(
+    ...(
+      cards.length
+      ? cards
+      : [
+          el(
+            "p",
+            "message",
+            "No upcoming open houses at this time. Please check back soon or call (201) 641-1333."
+          )
+        ]
+    )
+  );
+}
+
+/* LOAD ALL DATABASES */
+
+async function load() {
+
+  try {
+
+    snapshot = await Promise.all([
+      read("openhouses"),
+      read("properties"),
+      read("agents")
+    ]);
+
+    render();
+
+  } catch (error) {
+
+    console.error(error);
+
+    grid.replaceChildren(
+      el(
+        "p",
+        "message",
+        "We are unable to load open houses right now. Please refresh or call (201) 641-1333."
+      )
+    );
+  }
+}
+
+/* AUTOMATIC REFRESH */
+
+load();
+
+setInterval(() => {
+  if (snapshot) render();
+}, 60000);
+
+setInterval(load, 300000);
 
 </script>
 
